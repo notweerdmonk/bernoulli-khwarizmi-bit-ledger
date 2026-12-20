@@ -35,10 +35,10 @@ _**A computational experiment in randomness, probability, and convergence.**_
 <!-- COIN_STATS_START -->
 ## Current Results
 
-- Total tosses: 465
-- Number of ones: 225
-- Current probability estimate: 0.48387097
-- Current percentage of ones: 48.387097%
+- Total tosses: 466
+- Number of ones: 226
+- Current probability estimate: 0.48497854
+- Current percentage of ones: 48.497854%
 
 The current estimate is calculated as:
 
